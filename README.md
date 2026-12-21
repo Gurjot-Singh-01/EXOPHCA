@@ -21,6 +21,8 @@ this project reports instead of hiding. The pages therefore lead with the
 compatibility tier, the habitable-zone class and the uncertainty, and show the
 score last with that caveat beside it.
 
+Deployed Project link: https://exophca-01.streamlit.app/
+
 ## What this is, and what it is not
 
 **It is** a transparent scoring and comparison exercise: an ESI-style
